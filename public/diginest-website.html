@@ -1,0 +1,1227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DigiNest | Website Design, Development &amp; AI Solutions Agency</title>
+    <meta
+      name="description"
+      content="DigiNest helps businesses worldwide establish and grow their digital presence through modern website design, custom website development, e-commerce solutions and AI-powered digital experiences."
+    />
+    <meta property="og:title" content="DigiNest | Website Design, Development & AI Solutions Agency" />
+    <meta
+      property="og:description"
+      content="We design and develop high-performing websites and intelligent digital solutions that help businesses stand out, connect with customers and grow worldwide."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/aistudio/NewLgoo_40297eb4.png" />
+    <link rel="icon" type="image/png" href="assets/aistudio/NewLgoo_40297eb4.png" />
+    <link rel="apple-touch-icon" href="assets/aistudio/NewLgoo_40297eb4.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+              sans: ['Manrope', 'Inter', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "DigiNest",
+        "description": "DigiNest helps businesses establish and grow their digital presence through modern website design, custom website development, e-commerce solutions and AI-powered digital experiences.",
+        "founder": {
+          "@type": "Person",
+          "name": "Vishal Patel",
+          "jobTitle": "Founder & Web Developer"
+        },
+        "email": "diginestvp@gmail.com",
+        "telephone": "+91 8103748593",
+        "areaServed": ["United States", "United Kingdom", "Canada", "Australia", "United Arab Emirates", "India", "Worldwide"]
+      }
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+        background-color: #06132b;
+        color: #ffffff;
+        font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+      }
+      body {
+        margin: 0;
+        background-color: #06132b;
+        color: #ffffff;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+      .font-display {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      }
+      .font-mono-data {
+        font-family: 'JetBrains Mono', monospace;
+        font-variant-numeric: tabular-nums;
+      }
+      .architectural-grid {
+        background-image: linear-gradient(to right, rgba(232, 184, 74, 0.06) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(232, 184, 74, 0.06) 1px, transparent 1px);
+        background-size: 64px 64px;
+      }
+      .gold-radial-glow {
+        background: radial-gradient(circle at 72% 28%, rgba(232, 184, 74, 0.14) 0%, rgba(10, 29, 58, 0.28) 42%, transparent 72%);
+      }
+      .page-section {
+        display: none;
+      }
+      .page-section.active {
+        display: block;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col bg-[#06132B] text-white selection:bg-[#E8B84A] selection:text-[#06132B]">
+    <!-- STICKY TOP NAVBAR -->
+    <header class="sticky top-0 z-40 border-b border-white/10 bg-[#06132B]/90 backdrop-blur-md">
+      <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 shrink-0">
+          <img
+            src="assets/aistudio/NewLgoo_40297eb4.png"
+            alt="DigiNest Logo"
+            class="h-10 w-10 rounded-full object-cover border border-[#E8B84A]/45 bg-[#06132B]"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <span
+            style="display:none"
+            class="h-10 w-10 items-center justify-center rounded-full border border-[#E8B84A]/50 bg-[#0A1D3A] font-display text-sm font-bold text-[#FFD77A]"
+          >
+            DN
+          </span>
+          <span class="flex flex-col leading-none">
+            <span class="font-display text-lg font-bold tracking-tight text-white">
+              Digi<span class="text-[#E8B84A]">Nest</span>
+            </span>
+            <span class="mt-0.5 text-[10px] font-medium tracking-wide text-[#AAB5C5]">
+              Digital Experiences Worldwide
+            </span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7" aria-label="Main Navigation">
+          <a href="#home" data-nav="home" onclick="navigateTo('home'); return false;" class="nav-link text-sm font-medium text-[#FFD77A] whitespace-nowrap">Home</a>
+          <a href="#services" data-nav="services" onclick="navigateTo('services'); return false;" class="nav-link text-sm font-medium text-[#AAB5C5] hover:text-white whitespace-nowrap">Services</a>
+          <a href="#portfolio" data-nav="portfolio" onclick="navigateTo('portfolio'); return false;" class="nav-link text-sm font-medium text-[#AAB5C5] hover:text-white whitespace-nowrap">Portfolio</a>
+          <a href="#about" data-nav="about" onclick="navigateTo('about'); return false;" class="nav-link text-sm font-medium text-[#AAB5C5] hover:text-white whitespace-nowrap">About</a>
+          <a href="#testimonials" data-nav="testimonials" onclick="navigateTo('testimonials'); return false;" class="nav-link text-sm font-medium text-[#AAB5C5] hover:text-white whitespace-nowrap">Testimonials</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="navigateTo('contact')"
+            class="hidden sm:inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-[#E8B84A] px-4 py-2 text-xs font-bold text-[#06132B] hover:bg-[#FFD77A] transition-colors cursor-pointer whitespace-nowrap"
+          >
+            <span>Start Your Project</span>
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            onclick="toggleMobileMenu()"
+            aria-label="Toggle Menu"
+            class="inline-flex md:hidden h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-[#0A1D3A] text-white cursor-pointer"
+          >
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="hidden border-t border-white/10 bg-[#06132B] px-4 py-4 md:hidden">
+        <div class="flex flex-col gap-3">
+          <a href="#home" onclick="navigateTo('home'); toggleMobileMenu(); return false;" class="rounded-lg px-3 py-2 text-sm font-medium text-white hover:bg-[#0A1D3A]">Home</a>
+          <a href="#services" onclick="navigateTo('services'); toggleMobileMenu(); return false;" class="rounded-lg px-3 py-2 text-sm font-medium text-[#AAB5C5] hover:bg-[#0A1D3A] hover:text-white">Services</a>
+          <a href="#portfolio" onclick="navigateTo('portfolio'); toggleMobileMenu(); return false;" class="rounded-lg px-3 py-2 text-sm font-medium text-[#AAB5C5] hover:bg-[#0A1D3A] hover:text-white">Portfolio</a>
+          <a href="#about" onclick="navigateTo('about'); toggleMobileMenu(); return false;" class="rounded-lg px-3 py-2 text-sm font-medium text-[#AAB5C5] hover:bg-[#0A1D3A] hover:text-white">About</a>
+          <a href="#testimonials" onclick="navigateTo('testimonials'); toggleMobileMenu(); return false;" class="rounded-lg px-3 py-2 text-sm font-medium text-[#AAB5C5] hover:bg-[#0A1D3A] hover:text-white">Testimonials</a>
+          <button
+            type="button"
+            onclick="navigateTo('contact'); toggleMobileMenu();"
+            class="mt-2 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#E8B84A] px-4 py-2.5 text-sm font-bold text-[#06132B]"
+          >
+            Start Your Project →
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ==================== HOME ==================== -->
+      <section id="page-home" class="page-section active">
+        <div class="relative overflow-hidden border-b border-white/10 bg-[#06132B]">
+          <div aria-hidden="true" class="architectural-grid pointer-events-none absolute inset-0 opacity-60"></div>
+          <div aria-hidden="true" class="gold-radial-glow pointer-events-none absolute inset-0"></div>
+
+          <div class="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+            <div class="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-12">
+              <div class="flex flex-col justify-center lg:col-span-6">
+                <p class="text-sm font-medium tracking-wide text-[#FFD77A]">
+                  Creative Solutions. Smart Technology. Global Ambitions.
+                </p>
+                <h1 class="mt-4 font-display font-bold tracking-tight text-white" style="font-size: clamp(2.15rem, 4vw, 3.5rem); line-height: 1.1;">
+                  Transform Your Business Into a Powerful Digital Experience.
+                </h1>
+                <p class="mt-6 max-w-xl text-base leading-relaxed text-[#AAB5C5] sm:text-lg">
+                  We design and develop high-performing websites and intelligent digital solutions that help businesses stand out, connect with customers and grow worldwide.
+                </p>
+                <div class="mt-8 flex flex-wrap items-center gap-4">
+                  <button
+                    type="button"
+                    onclick="navigateTo('contact')"
+                    class="inline-flex min-h-[46px] items-center gap-2 rounded-lg bg-[#E8B84A] px-6 py-3 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A] transition-colors cursor-pointer"
+                  >
+                    <span>Start Your Project</span>
+                    <span aria-hidden="true">→</span>
+                  </button>
+                  <button
+                    type="button"
+                    onclick="navigateTo('portfolio')"
+                    class="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-white/20 bg-[#0A1D3A]/60 px-6 py-3 text-sm font-semibold text-white hover:border-[#E8B84A] hover:text-[#FFD77A] transition-colors cursor-pointer"
+                  >
+                    Explore Our Work
+                  </button>
+                </div>
+                <p class="mt-8 text-xs text-[#AAB5C5]">
+                  Serving clients across United States · United Kingdom · Canada · Australia · UAE · India
+                </p>
+              </div>
+
+              <!-- Intro Video Showcase -->
+              <div class="relative flex flex-col justify-center lg:col-span-6">
+                <div class="relative overflow-hidden rounded-xl border border-[#E8B84A]/30 bg-[#0A1D3A] shadow-2xl">
+                  <div class="relative aspect-square max-h-[460px] w-full bg-[#040E21] flex items-center justify-center">
+                    <video
+                      id="heroIntroVideo"
+                      src="assets/aistudio/diginest_intro_video_c410698a.mp4"
+                      poster="assets/aistudio/Post1_Services_e3962979.png"
+                      autoplay
+                      muted
+                      loop
+                      playsinline
+                      controls
+                      onerror="this.style.display='none'; document.getElementById('heroVideoFallback').style.display='flex';"
+                      class="h-full w-full object-contain"
+                    ></video>
+                    <div id="heroVideoFallback" style="display:none" class="flex-col items-center justify-center p-8 text-center">
+                      <div class="h-16 w-16 rounded-full border border-[#E8B84A]/50 bg-[#06132B] flex items-center justify-center font-display text-2xl font-bold text-[#FFD77A]">DN</div>
+                      <p class="mt-4 font-display text-xl font-bold text-white">DigiNest Digital Agency</p>
+                      <p class="mt-2 max-w-xs text-xs text-[#AAB5C5]">Custom Websites · E-commerce · AI Integrations · UGC &amp; Thumbnails</p>
+                    </div>
+                    <button
+                      type="button"
+                      id="muteToggleBtn"
+                      onclick="toggleHeroMute()"
+                      class="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-[#06132B]/85 px-3 py-1.5 text-xs font-semibold text-[#FFD77A] backdrop-blur-md hover:border-[#E8B84A] cursor-pointer"
+                    >
+                      Unmute
+                    </button>
+                  </div>
+                  <div class="border-t border-white/10 bg-[#06132B] px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                      <p class="text-xs font-medium text-[#FFD77A]">DigiNest Agency Reel</p>
+                      <p class="mt-0.5 text-xs text-[#AAB5C5]">Web Design · Development · AI Solutions · Creative Media</p>
+                    </div>
+                    <button
+                      type="button"
+                      onclick="navigateTo('services')"
+                      class="inline-flex items-center gap-1.5 rounded-md border border-[#E8B84A]/40 bg-[#0A1D3A] px-3 py-1.5 text-xs font-semibold text-[#FFD77A] hover:border-[#E8B84A] cursor-pointer"
+                    >
+                      View Services →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services Overview -->
+        <div class="border-b border-white/10 bg-[#06132B] py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+              <div class="max-w-2xl">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Core Capabilities</p>
+                <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                  Digital Services Engineered for Business Growth
+                </h2>
+              </div>
+              <button
+                type="button"
+                onclick="navigateTo('services')"
+                class="inline-flex items-center gap-2 text-sm font-semibold text-[#FFD77A] hover:text-white cursor-pointer"
+              >
+                Explore All Services →
+              </button>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
+              <div class="lg:col-span-5 overflow-hidden rounded-xl border border-[#E8B84A]/25 bg-[#0A1D3A]">
+                <img
+                  src="assets/aistudio/Post1_Services_e3962979.png"
+                  alt="DigiNest Services Showcase"
+                  class="w-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div style="display:none" class="aspect-square flex-col items-center justify-center gap-3 p-8 text-center">
+                  <span class="font-display text-2xl font-bold text-[#FFD77A]">DigiNest Our Services</span>
+                  <span class="text-xs text-[#AAB5C5]">Website Design · Development · UGC Videos · YouTube Thumbnails · AI Solutions</span>
+                </div>
+              </div>
+              <div id="homeCoreServicesGrid" class="lg:col-span-7 grid grid-cols-1 gap-5 sm:grid-cols-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Choose DigiNest -->
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 gap-12 lg:grid-cols-12">
+              <div class="lg:col-span-4 space-y-5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Why Choose DigiNest</p>
+                <h2 class="font-display text-3xl font-bold tracking-tight text-white">
+                  Thoughtful Design Meets Reliable Engineering.
+                </h2>
+                <p class="text-sm leading-relaxed text-[#AAB5C5]">
+                  Led by founder Vishal Patel, DigiNest partners directly with ambitious businesses worldwide to craft digital experiences without unnecessary agency friction.
+                </p>
+              </div>
+              <div id="whyChooseGrid" class="lg:col-span-8 grid grid-cols-1 gap-4 sm:grid-cols-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Portfolio -->
+        <div class="border-b border-white/10 bg-[#06132B] py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+              <div class="max-w-2xl">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Featured Demo Portfolio</p>
+                <h2 class="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                  Concept Showcase Across Global Industries
+                </h2>
+                <p class="mt-3 text-sm text-[#AAB5C5]">
+                  Each concept below is an illustrative demonstration project built by DigiNest to show industry-specific design direction and interactive capability.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="navigateTo('portfolio')"
+                class="inline-flex items-center gap-2 rounded-lg border border-white/15 px-4 py-2.5 text-sm font-semibold text-white hover:border-[#E8B84A] hover:text-[#FFD77A] cursor-pointer"
+              >
+                View All 8 Demo Projects →
+              </button>
+            </div>
+
+            <div id="homeFeaturedGrid" class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+
+            <div class="mt-14 flex flex-col items-start justify-between gap-6 rounded-xl border border-[#E8B84A]/30 bg-[#0A1D3A] p-8 sm:flex-row sm:items-center">
+              <div>
+                <h3 class="font-display text-xl font-bold text-white sm:text-2xl">
+                  Have a Project in Mind? Let's Build It Together.
+                </h3>
+                <p class="mt-1.5 text-sm text-[#AAB5C5]">
+                  Tell us about your business goals and receive a clear, tailored proposal.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="navigateTo('contact')"
+                class="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#E8B84A] px-6 py-3 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A] cursor-pointer shrink-0"
+              >
+                Start Your Project →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonials Teaser -->
+        <div class="bg-[#0A1D3A]/35 py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">
+                  Sample Testimonials – Illustrative Only
+                </p>
+                <h2 class="mt-2 font-display text-2xl font-bold text-white sm:text-3xl">
+                  Built for Real-World Client Confidence
+                </h2>
+                <p class="mt-2 max-w-2xl text-sm text-[#AAB5C5]">
+                  The cards below are illustrative placeholder examples demonstrating how verified client feedback is presented once projects launch.
+                </p>
+              </div>
+              <button
+                type="button"
+                onclick="navigateTo('testimonials')"
+                class="inline-flex items-center gap-2 text-sm font-semibold text-[#FFD77A] hover:text-white cursor-pointer"
+              >
+                View Testimonials Section →
+              </button>
+            </div>
+            <div id="homeTestimonialsGrid" class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES ==================== -->
+      <section id="page-services" class="page-section bg-[#06132B]">
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-16 sm:py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Our Services</p>
+              <h1 class="mt-3 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+                Website Design, Custom Engineering &amp; AI Solutions for Growing Businesses.
+              </h1>
+              <p class="mt-5 max-w-2xl text-base leading-relaxed text-[#AAB5C5]">
+                Every service is tailored to your business model, customer journey, and international market goals—combining visual polish with dependable engineering and creative digital media.
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="overflow-hidden rounded-xl border border-[#E8B84A]/30 bg-[#06132B] shadow-xl">
+                <img src="assets/aistudio/Post1_Services_e3962979.png" alt="DigiNest Services" class="w-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div style="display:none" class="aspect-video items-center justify-center p-6 text-center font-display text-lg font-bold text-[#FFD77A]">
+                  10 Specialized Digital Services
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="py-16">
+          <div id="detailedServicesList" class="mx-auto max-w-7xl space-y-8 px-4 sm:px-6 lg:px-8"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PORTFOLIO ==================== -->
+      <section id="page-portfolio" class="page-section bg-[#06132B]">
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-16 sm:py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Demo Portfolio Showcase</p>
+            <h1 class="mt-3 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+              Industry-Specific Concept Websites Designed &amp; Engineered by DigiNest.
+            </h1>
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-[#AAB5C5]">
+              Explore eight distinct demonstration projects—each featuring its own visual palette, layout architecture, and interactive live preview. Every showcase below is clearly marked as a Demo Project.
+            </p>
+            <div id="portfolioFilters" class="mt-8 flex flex-wrap items-center gap-2"></div>
+          </div>
+        </div>
+        <div class="py-16">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div id="portfolioAllGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT ==================== -->
+      <section id="page-about" class="page-section bg-[#06132B]">
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-16 sm:py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">About DigiNest</p>
+            <h1 class="mt-3 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+              Building Better Digital Experiences for a Growing World.
+            </h1>
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-[#AAB5C5]">
+              DigiNest helps businesses establish and grow their digital presence through modern website design, custom website development, e-commerce solutions and AI-powered digital experiences.
+            </p>
+          </div>
+        </div>
+
+        <div class="border-b border-white/10 py-16">
+          <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 sm:px-6 md:grid-cols-2 lg:px-8">
+            <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-8">
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Our Vision</p>
+              <h2 class="mt-3 font-display text-2xl font-bold text-white">Meaningful Digital Presence Worldwide</h2>
+              <p class="mt-4 text-sm leading-relaxed text-[#AAB5C5]">
+                To help businesses worldwide establish a powerful and meaningful digital presence through modern technology and creative solutions.
+              </p>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-8">
+              <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Our Mission</p>
+              <h2 class="mt-3 font-display text-2xl font-bold text-white">User-Focused &amp; Innovative Delivery</h2>
+              <p class="mt-4 text-sm leading-relaxed text-[#AAB5C5]">
+                To deliver professional, user-focused and innovative websites that help businesses achieve their digital goals.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-b border-white/10 py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 items-center gap-12 rounded-xl border border-white/10 bg-[#0A1D3A] p-6 sm:p-10 lg:grid-cols-12">
+              <div class="lg:col-span-5">
+                <div class="overflow-hidden rounded-xl border border-white/15 bg-[#06132B]">
+                  <img
+                    src="src/assets/images/founder_vishal_portrait_1795854136742.jpg"
+                    alt="Vishal Patel — Founder & Web Developer at DigiNest"
+                    class="aspect-[3/4] w-full object-cover"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                  />
+                  <div style="display:none" class="aspect-[3/4] w-full flex-col items-center justify-center bg-[#06132B] p-8 text-center">
+                    <span class="font-display text-4xl font-bold text-[#FFD77A]">VP</span>
+                    <span class="mt-2 text-sm text-[#AAB5C5]">Vishal Patel — Founder</span>
+                  </div>
+                  <div class="border-t border-white/10 bg-[#06132B] px-4 py-2.5 text-xs text-[#AAB5C5]">
+                    Founder Portrait Placeholder — Vishal Patel
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-7 space-y-6">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Meet the Founder</p>
+                  <h2 class="mt-2 font-display text-3xl font-bold text-white">Vishal Patel</h2>
+                  <p class="mt-1 text-sm font-medium text-[#FFD77A]">Founder &amp; Web Developer</p>
+                </div>
+                <p class="text-base leading-relaxed text-[#AAB5C5]">
+                  Vishal Patel is the founder of DigiNest, focused on building modern digital experiences through website design, development and emerging AI technologies.
+                </p>
+                <p class="text-sm leading-relaxed text-[#AAB5C5]">
+                  Every client engagement is led with direct technical accountability—combining clear business strategy, responsive user interface craft, and emerging AI capabilities to build websites that genuinely serve customers.
+                </p>
+                <div class="grid grid-cols-1 gap-3 border-t border-white/10 pt-6 sm:grid-cols-2 text-sm">
+                  <a href="mailto:diginestvp@gmail.com" class="text-white hover:text-[#FFD77A]">diginestvp@gmail.com</a>
+                  <a href="tel:+918103748593" class="font-mono-data text-white hover:text-[#FFD77A]">+91 8103748593</a>
+                </div>
+                <button
+                  type="button"
+                  onclick="navigateTo('contact')"
+                  class="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-[#E8B84A] px-6 py-3 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A] cursor-pointer"
+                >
+                  Discuss Your Project →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="py-16">
+          <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+            <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-8">
+              <h2 class="font-display text-xl font-bold text-white">International Markets</h2>
+              <p class="mt-3 text-sm text-[#AAB5C5]">DigiNest collaborates remotely with businesses across key global regions:</p>
+              <div class="mt-5 grid grid-cols-2 gap-3 text-sm text-white">
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">United States</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">United Kingdom</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">Canada</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">Australia</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">United Arab Emirates</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5">India</div>
+                <div class="rounded-lg border border-white/10 bg-[#06132B] px-4 py-2.5 col-span-2">Worldwide</div>
+              </div>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-8">
+              <h2 class="font-display text-xl font-bold text-white">Businesses We Serve</h2>
+              <p class="mt-3 text-sm text-[#AAB5C5]">Tailored web architecture designed for modern commercial sectors:</p>
+              <ul class="mt-5 grid grid-cols-1 gap-2.5 text-sm text-[#AAB5C5] sm:grid-cols-2">
+                <li>· Small and medium-sized businesses</li>
+                <li>· Startups and entrepreneurs</li>
+                <li>· E-commerce brands</li>
+                <li>· Real estate businesses</li>
+                <li>· Restaurants and hospitality</li>
+                <li>· Healthcare and wellness</li>
+                <li>· Coaches and consultants</li>
+                <li>· Professional service providers</li>
+                <li>· Personal brands</li>
+                <li>· Established website redesigns</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS ==================== -->
+      <section id="page-testimonials" class="page-section bg-[#06132B]">
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-16 sm:py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">
+              Sample Testimonials – Illustrative Only
+            </p>
+            <h1 class="mt-3 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+              Client Feedback Structure &amp; Illustrative Examples.
+            </h1>
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-[#AAB5C5]">
+              Transparency comes first at DigiNest. The cards below are illustrative placeholder examples showing how genuine customer reviews will be presented as client engagements complete—never fabricated ratings or invented companies.
+            </p>
+          </div>
+        </div>
+        <div class="py-16">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div id="allTestimonialsGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT ==================== -->
+      <section id="page-contact" class="page-section bg-[#06132B]">
+        <div class="border-b border-white/10 bg-[#0A1D3A]/45 py-16 sm:py-20">
+          <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Start Your Project</p>
+            <h1 class="mt-3 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl">
+              Let's Build Something Amazing Together.
+            </h1>
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-[#AAB5C5]">
+              Have an idea, business or project in mind? Tell us what you need. Let's turn your vision into a powerful digital experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16">
+          <div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+            <div class="lg:col-span-5 space-y-6">
+              <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-8 space-y-6">
+                <div>
+                  <h2 class="font-display text-xl font-bold text-white">Direct Contact</h2>
+                  <p class="mt-2 text-sm text-[#AAB5C5]">
+                    Prefer speaking directly? Connect with founder Vishal Patel via email, phone, or WhatsApp.
+                  </p>
+                </div>
+                <div class="space-y-4 border-t border-white/10 pt-5 text-sm">
+                  <div>
+                    <p class="text-xs text-[#AAB5C5]">Founder</p>
+                    <p class="mt-0.5 font-semibold text-white">Vishal Patel</p>
+                  </div>
+                  <div>
+                    <p class="text-xs text-[#AAB5C5]">Email</p>
+                    <a href="mailto:diginestvp@gmail.com" class="mt-1 inline-block font-medium text-[#FFD77A] hover:underline">
+                      diginestvp@gmail.com
+                    </a>
+                  </div>
+                  <div>
+                    <p class="text-xs text-[#AAB5C5]">Phone &amp; WhatsApp</p>
+                    <a href="tel:+918103748593" class="mt-1 inline-block font-mono-data font-medium text-white hover:text-[#FFD77A]">
+                      +91 8103748593
+                    </a>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-3 border-t border-white/10 pt-6">
+                  <a
+                    href="https://wa.me/918103748593?text=Hello%20Vishal%2C%20I%20would%20like%20to%20discuss%20a%20website%20project%20with%20DigiNest."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#E8B84A] px-5 py-2.5 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A]"
+                  >
+                    Message on WhatsApp
+                  </a>
+                  <a
+                    href="mailto:diginestvp@gmail.com?subject=DigiNest%20Project%20Inquiry"
+                    class="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-white/15 bg-[#06132B] px-5 py-2.5 text-sm font-semibold text-white hover:border-[#E8B84A] hover:text-[#FFD77A]"
+                  >
+                    Send Direct Email
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="rounded-xl border border-white/10 bg-[#0A1D3A] p-6 sm:p-10">
+                <h2 class="font-display text-2xl font-bold text-white">Project Inquiry Form</h2>
+                <p class="mt-1.5 text-sm text-[#AAB5C5]">
+                  Share your goals below. Submissions are routed directly to diginestvp@gmail.com.
+                </p>
+
+                <div id="formSuccessBox" class="hidden mt-6 rounded-xl border border-emerald-400/40 bg-emerald-950/40 p-5 text-sm text-white"></div>
+                <div id="formErrorBox" class="hidden mt-6 rounded-xl border border-rose-400/40 bg-rose-950/40 p-4 text-sm text-rose-200"></div>
+
+                <form
+                  id="diginestInquiryForm"
+                  action="https://formsubmit.co/diginestvp@gmail.com"
+                  method="POST"
+                  onsubmit="handleStaticFormSubmit(event)"
+                  class="mt-6 space-y-5"
+                >
+                  <input type="hidden" name="_subject" value="New Project Inquiry from DigiNest Website" />
+                  <input type="hidden" name="_captcha" value="false" />
+                  <input type="hidden" name="_template" value="table" />
+
+                  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="fFullName" class="block text-xs font-semibold text-white">Full Name *</label>
+                      <input id="fFullName" name="Full Name" type="text" required minlength="2" placeholder="Alex Morgan" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white placeholder:text-[#AAB5C5]/50 focus:border-[#E8B84A] focus:outline-none" />
+                    </div>
+                    <div>
+                      <label for="fBusinessName" class="block text-xs font-semibold text-white">Business Name</label>
+                      <input id="fBusinessName" name="Business Name" type="text" placeholder="Optional company or brand name" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white placeholder:text-[#AAB5C5]/50 focus:border-[#E8B84A] focus:outline-none" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="fEmail" class="block text-xs font-semibold text-white">Email Address *</label>
+                      <input id="fEmail" name="Email" type="email" required placeholder="you@company.com" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white placeholder:text-[#AAB5C5]/50 focus:border-[#E8B84A] focus:outline-none" />
+                    </div>
+                    <div>
+                      <label for="fCountry" class="block text-xs font-semibold text-white">Country *</label>
+                      <input id="fCountry" name="Country" type="text" required minlength="2" placeholder="e.g., United States, UK, UAE, India" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white placeholder:text-[#AAB5C5]/50 focus:border-[#E8B84A] focus:outline-none" />
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                    <div>
+                      <label for="fService" class="block text-xs font-semibold text-white">Service Required *</label>
+                      <select id="fService" name="Service Required" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white focus:border-[#E8B84A] focus:outline-none">
+                        <option value="Business Website">Business Website</option>
+                        <option value="E-commerce Website">E-commerce Website</option>
+                        <option value="Website Redesign">Website Redesign</option>
+                        <option value="AI Solutions">AI Solutions</option>
+                        <option value="Landing Page">Landing Page</option>
+                        <option value="UGC Videos">UGC Videos</option>
+                        <option value="Thumbnail Design">Thumbnail Design (for YouTube)</option>
+                        <option value="Other">Other</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="fBudget" class="block text-xs font-semibold text-white">Estimated Budget *</label>
+                      <select id="fBudget" name="Estimated Budget" class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white focus:border-[#E8B84A] focus:outline-none">
+                        <option value="Under $1,000">Under $1,000</option>
+                        <option value="$1,000 – $2,500" selected>$1,000 – $2,500</option>
+                        <option value="$2,500 – $5,000">$2,500 – $5,000</option>
+                        <option value="$5,000 – $10,000">$5,000 – $10,000</option>
+                        <option value="$10,000+">$10,000+</option>
+                        <option value="Not sure yet — looking for guidance">Not sure yet — looking for guidance</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="fDescription" class="block text-xs font-semibold text-white">Project Description *</label>
+                    <textarea id="fDescription" name="Project Description" rows="5" required minlength="20" placeholder="Tell us about your business, key pages or features needed, and your desired launch timeframe..." class="mt-2 w-full rounded-lg border border-white/15 bg-[#06132B] px-4 py-3 text-sm text-white placeholder:text-[#AAB5C5]/50 focus:border-[#E8B84A] focus:outline-none"></textarea>
+                  </div>
+
+                  <button
+                    id="submitInquiryBtn"
+                    type="submit"
+                    class="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg bg-[#E8B84A] px-6 py-3 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A] cursor-pointer"
+                  >
+                    Submit Project Inquiry
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 bg-[#040E21] text-sm">
+      <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 md:grid-cols-12">
+          <div class="md:col-span-4 space-y-4">
+            <div class="flex items-center gap-3">
+              <img src="assets/aistudio/NewLgoo_40297eb4.png" alt="DigiNest" class="h-9 w-9 rounded-full border border-[#E8B84A]/45" onerror="this.style.display='none'" />
+              <span class="font-display text-lg font-bold text-white">Digi<span class="text-[#E8B84A]">Nest</span></span>
+            </div>
+            <p class="text-sm font-medium text-[#FFD77A]">We Build Digital Experiences That Grow Businesses.</p>
+            <p class="text-xs leading-relaxed text-[#AAB5C5]">
+              DigiNest helps businesses worldwide establish and grow their digital presence through modern website design, custom development, e-commerce, and AI-powered experiences.
+            </p>
+          </div>
+          <div class="md:col-span-2 space-y-3">
+            <h3 class="font-display text-xs font-semibold uppercase tracking-wider text-white">Quick Links</h3>
+            <ul class="space-y-2 text-xs text-[#AAB5C5]">
+              <li><a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-[#FFD77A]">Home</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#FFD77A]">Services</a></li>
+              <li><a href="#portfolio" onclick="navigateTo('portfolio'); return false;" class="hover:text-[#FFD77A]">Portfolio</a></li>
+              <li><a href="#about" onclick="navigateTo('about'); return false;" class="hover:text-[#FFD77A]">About</a></li>
+              <li><a href="#testimonials" onclick="navigateTo('testimonials'); return false;" class="hover:text-[#FFD77A]">Testimonials</a></li>
+              <li><a href="#contact" onclick="navigateTo('contact'); return false;" class="hover:text-[#FFD77A]">Contact</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-3 space-y-3">
+            <h3 class="font-display text-xs font-semibold uppercase tracking-wider text-white">Core Services</h3>
+            <ul class="space-y-2 text-xs text-[#AAB5C5]">
+              <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#FFD77A]">Website Design &amp; Redesign</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#FFD77A]">Business &amp; E-commerce Sites</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#FFD77A]">AI Website Solutions</a></li>
+              <li><a href="#services" onclick="navigateTo('services'); return false;" class="hover:text-[#FFD77A]">UGC Videos &amp; YouTube Thumbnails</a></li>
+            </ul>
+          </div>
+          <div class="md:col-span-3 space-y-3">
+            <h3 class="font-display text-xs font-semibold uppercase tracking-wider text-white">Contact DigiNest</h3>
+            <div class="space-y-2 text-xs text-[#AAB5C5]">
+              <p>Founder: <span class="text-white font-medium">Vishal Patel</span></p>
+              <p><a href="mailto:diginestvp@gmail.com" class="hover:text-[#FFD77A]">diginestvp@gmail.com</a></p>
+              <p><a href="tel:+918103748593" class="font-mono-data hover:text-[#FFD77A]">+91 8103748593</a></p>
+              <p><a href="https://wa.me/918103748593" target="_blank" rel="noopener noreferrer" class="text-[#FFD77A] hover:underline">Chat on WhatsApp</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10 border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#AAB5C5]">
+          <p>© 2026 DigiNest. All Rights Reserved.</p>
+          <p>Founded by Vishal Patel · Serving Businesses Worldwide</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP & TOP BUTTONS -->
+    <div class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5">
+      <button
+        type="button"
+        onclick="window.scrollTo({top:0, behavior:'smooth'})"
+        aria-label="Scroll to top"
+        class="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-[#0A1D3A]/90 text-white hover:border-[#E8B84A] cursor-pointer shadow-lg"
+      >
+        ↑
+      </button>
+      <a
+        href="https://wa.me/918103748593?text=Hello%20DigiNest%2C%20I%20would%20like%20to%20discuss%20a%20project."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex h-11 items-center gap-2 rounded-full bg-[#E8B84A] px-4 text-xs font-bold text-[#06132B] hover:bg-[#FFD77A] shadow-xl"
+      >
+        WhatsApp
+      </a>
+    </div>
+
+    <!-- LIVE DEMO MODAL -->
+    <div id="demoModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+      <div class="flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-[#06132B] shadow-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-[#0A1D3A] px-5 py-3.5">
+          <div>
+            <p class="text-xs text-[#FFD77A] font-semibold">Demo Project · <span id="modalIndustry"></span></p>
+            <h3 id="modalTitle" class="font-display text-lg font-bold text-white"></h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="vpDesktopBtn" onclick="setModalViewport('desktop')" class="rounded-lg border border-white/15 bg-[#06132B] px-2.5 py-1.5 text-[11px] font-semibold text-[#FFD77A] cursor-pointer">Desktop</button>
+            <button type="button" id="vpMobileBtn" onclick="setModalViewport('mobile')" class="rounded-lg border border-white/15 px-2.5 py-1.5 text-[11px] font-semibold text-[#AAB5C5] cursor-pointer">Mobile</button>
+            <button type="button" id="tabLiveDemo" onclick="setModalTab('demo')" class="rounded-lg bg-[#E8B84A] px-3 py-1.5 text-xs font-bold text-[#06132B] cursor-pointer">Live Demo</button>
+            <button type="button" id="tabProjectDetails" onclick="setModalTab('details')" class="rounded-lg border border-white/15 px-3 py-1.5 text-xs font-semibold text-white cursor-pointer">Project Details</button>
+            <button type="button" onclick="closeDemoModal()" class="ml-1 rounded-lg border border-white/15 px-3 py-1.5 text-xs font-semibold text-[#AAB5C5] hover:text-white cursor-pointer">Close ✕</button>
+          </div>
+        </div>
+        <div id="modalBody" class="overflow-y-auto p-5 sm:p-6"></div>
+      </div>
+    </div>
+
+    <!-- APPLICATION SCRIPT -->
+    <script>
+      const CORE_SERVICES = [
+        { num: '01', title: 'Website Design', desc: 'Beautiful, modern and user-focused website experiences.', cat: 'Business Website' },
+        { num: '02', title: 'Website Development', desc: 'Custom, responsive and scalable websites built for business needs.', cat: 'Business Website' },
+        { num: '03', title: 'AI-Powered Solutions', desc: 'Intelligent digital experiences and AI integrations.', cat: 'AI Solutions' },
+        { num: '04', title: 'E-commerce Development', desc: 'Online stores designed to improve shopping experiences and sales.', cat: 'E-commerce Website' },
+        { num: '05', title: 'Business Websites', desc: 'Professional websites for companies, startups and service providers.', cat: 'Business Website' },
+        { num: '06', title: 'Website Redesign', desc: 'Transform outdated websites into modern digital experiences.', cat: 'Website Redesign' },
+      ];
+
+      const DETAILED_SERVICES = [
+        { num: '01', title: 'Custom Website Design', cat: 'Business Website', summary: 'Bespoke brand-first visual architecture crafted to position your business with international credibility from the first screen.', offers: 'UI/UX design systems, wireframes, and high-fidelity responsive screen compositions without generic templates.', who: 'Founders, growing brands, and established companies seeking a distinctive visual identity.', features: ['Bespoke design systems & component libraries', 'Conversion-oriented page hierarchy', 'Brand-aligned typography & imagery'] },
+        { num: '02', title: 'Business Website Development', cat: 'Business Website', summary: 'Custom, scalable web applications and corporate sites engineered for speed, accessibility, and search visibility.', offers: 'Full-stack React, Next.js, and Node.js engineering with semantic HTML, SEO metadata, and validated lead capture.', who: 'Consultancies, B2B firms, healthcare practices, real estate agencies, and startups.', features: ['Clean modern architecture & fast load times', 'Technical SEO, OpenGraph & Schema.org', 'Validated inquiry & booking workflows'] },
+        { num: '03', title: 'E-commerce Website Development', cat: 'E-commerce Website', summary: 'Modern digital storefronts designed to make product discovery effortless and guide shoppers smoothly through checkout.', offers: 'Custom storefronts featuring intuitive product filtering, lookbook layouts, and interactive shopping bags.', who: 'Direct-to-consumer brands, fashion & beauty retailers, and multi-product merchants.', features: ['Editorial merchandising & variant selection', 'Fast category filtering & interactive cart', 'Mobile-first checkout architecture'] },
+        { num: '04', title: 'Landing Page Development', cat: 'Landing Page', summary: 'Focused single-purpose pages built around one clear offer, campaign, or product launch to maximize visitor conversion.', offers: 'Structured persuasive layouts combining strong positioning, proof, and friction-free lead forms.', who: 'Startups launching new products, coaches, consultants, and campaign-driven teams.', features: ['Clear proposition-to-action sequencing', 'Single-CTA decision clarity', 'Fast load speed for paid traffic'] },
+        { num: '05', title: 'AI Website Solutions', cat: 'AI Solutions', summary: 'Practical artificial intelligence integrations that help visitors find answers faster and automate repetitive workflows.', offers: 'Custom AI-powered advisors, intelligent inquiry routing, and server-side LLM integrations.', who: 'Forward-thinking companies, SaaS teams, and service providers wanting smarter customer experiences.', features: ['Protected server-side AI boundaries', 'Guided recommendation & intake flows', 'Human handoff to email or WhatsApp'] },
+        { num: '06', title: 'Website Redesign', cat: 'Website Redesign', summary: 'Comprehensive transformation of dated, cluttered, or underperforming websites into modern digital flagships.', offers: 'Full UX audit, modernized brand presentation, mobile usability overhaul, and SEO preservation.', who: 'Established businesses whose existing website no longer reflects their true caliber.', features: ['Full visual & structural refresh', 'Mobile accessibility remediation', 'Search ranking preservation'] },
+        { num: '07', title: 'Responsive Web Development', cat: 'Business Website', summary: 'Fluid, device-agnostic interfaces engineered to adapt gracefully from smartphones to widescreen desktop monitors.', offers: 'Mobile-first CSS grids, touch-friendly controls, and fluid typography across standard viewports.', who: 'Any business whose customers browse on phones, tablets, and desktops.', features: ['Fluid clamp() typography & zero overflow', 'Generous touch targets for mobile', 'Optimized media performance'] },
+        { num: '08', title: 'Website Maintenance', cat: 'Other', summary: 'Ongoing technical stewardship, content updates, security patching, and performance care year-round.', offers: 'Scheduled updates, uptime & form verification, layout refinements, and ongoing developer support.', who: 'Busy founders who want peace of mind without hiring in-house staff.', features: ['Routine security & dependency updates', 'Rapid content & imagery updates', 'Direct support channel with DigiNest'] },
+        { num: '09', title: 'UGC Videos', cat: 'UGC Videos', summary: 'Authentic, engaging user-generated style video content crafted to build brand trust and drive social conversion.', offers: 'Scripted product showcases, storytelling reels, and short-form edits formatted for Instagram, TikTok, and YouTube Shorts.', who: 'E-commerce brands, digital products, hospitality venues, and consumer startups.', features: ['Hook-first short-form pacing', 'Clean product demonstration & captions', 'Visually aligned with your brand kit'] },
+        { num: '10', title: 'Thumbnail Design (for YouTube)', cat: 'Thumbnail Design', summary: 'Eye-catching, high-clarity YouTube thumbnails engineered to maximize click-through rates and channel growth.', offers: 'Custom high-contrast composition, focal subject framing, readable bold typography, and consistent visual branding.', who: 'Founders, educators, podcasters, coaches, and business YouTube channels.', features: ['Mobile-legible typography at small sizes', 'Expressive lighting & contrast', 'Fast turnaround aligned with publishing'] },
+      ];
+
+      const WHY_CHOOSE = [
+        { num: '01', title: 'Business-Focused Approach', desc: 'Every layout and call to action is structured around conversion, clarity, and commercial goals.' },
+        { num: '02', title: 'Modern & Responsive Designs', desc: 'Tailored interfaces engineered for crisp visual hierarchy across desktops, tablets, and mobile.' },
+        { num: '03', title: 'Custom Development Solutions', desc: 'Clean, modern architectures built to match your exact operational workflows.' },
+        { num: '04', title: 'AI-Powered Innovation', desc: 'Practical integration of intelligent assistants and smart workflow automation.' },
+        { num: '05', title: 'User-Friendly Experiences', desc: 'Intuitive navigation, accessible typography, and fast page transitions.' },
+        { num: '06', title: 'International Client Support', desc: 'Seamless remote collaboration across US, UK, Canada, Australia, UAE, and India.' },
+        { num: '07', title: 'Clear Communication', desc: 'Direct collaboration with founder Vishal Patel—transparent milestones and zero layers.' },
+        { num: '08', title: 'Reliable Project Delivery', desc: 'Structured scoping, thorough QA across devices, and clean deployment.' },
+      ];
+
+      const DEMO_PROJECTS = [
+        { slug: 'luxestay', name: 'LuxeStay', industry: 'Hotel & Hospitality', group: 'Hospitality & Dining', domain: 'luxestay-resorts.demo', heroTitle: 'Coastal Sanctuaries Above the Horizon.', cta: 'Reserve Suite', img: 'src/assets/images/demo_luxestay_hotel_1795854136336.jpg', desc: 'Luxury hotel booking website featuring suite availability previews, editorial photography, and direct reservation flows.', overview: 'Concept digital flagship designed for boutique five-star resorts seeking direct suite bookings.', palette: { bg: '#16120E', surface: '#231D17', accent: '#D4AF37', text: '#FAF7F2' }, features: ['Interactive suite tier selector', 'Nights & guest reservation calculator', 'Curated dining & spa highlights'], stack: ['React', 'TypeScript', 'Tailwind CSS'], featured: true },
+        { slug: 'urbancart', name: 'UrbanCart', industry: 'E-commerce', group: 'Commerce & Retail', domain: 'urbancart-atelier.demo', heroTitle: 'Architectural Tailoring for Modern Wardrobes.', cta: 'Shop Collection', img: 'src/assets/images/demo_urbancart_fashion_1795854137480.jpg', desc: 'Modern fashion shopping website with curated lookbooks, instant category filtering, and interactive shopping bag preview.', overview: 'Balanced high-fashion editorial storytelling with crisp e-commerce merchandising.', palette: { bg: '#F4F1EC', surface: '#FFFFFF', accent: '#B45309', text: '#111111' }, features: ['Instant category filtering', 'Interactive shopping bag & subtotal', 'Clean garment lookbook grid'], stack: ['React', 'TypeScript', 'REST API'], featured: true },
+        { slug: 'medicare-plus', name: 'MediCare Plus', industry: 'Healthcare', group: 'Healthcare & Wellness', domain: 'medicare-clinic.demo', heroTitle: 'Calm, Specialist Care On Your Schedule.', cta: 'Book Visit', img: 'src/assets/images/demo_medicare_clinic_1795856634597.jpg', desc: 'Professional clinic and appointment booking website prioritizing calm clarity, specialist directories, and slot scheduling.', overview: 'Healthcare portal replacing confusing clinic sites with clear department routing and fast booking.', palette: { bg: '#F8FAFC', surface: '#FFFFFF', accent: '#0D9488', text: '#0F172A' }, features: ['Department & specialist directory', 'Interactive consultation slot picker', 'Accessible WCAG contrast'], stack: ['React', 'TypeScript', 'Node.js'], featured: true },
+        { slug: 'estatepro', name: 'EstatePro', industry: 'Real Estate', group: 'Real Estate & Tech', domain: 'estatepro-residences.demo', heroTitle: 'Curated Architectural Residences & Estates.', cta: 'View Listings', img: 'src/assets/images/demo_estatepro_villa_1795854137568.jpg', desc: 'Premium property listing website built for luxury residential brokerages and modern architectural developments.', overview: 'Architectural photography, floor specs, and private viewing inquiries in one cohesive platform.', palette: { bg: '#18181B', surface: '#27272A', accent: '#D97706', text: '#EAE6DF' }, features: ['Filterable residence types', 'Tabular architectural specifications', 'Direct private viewing requests'], stack: ['React', 'TypeScript', 'Tailwind CSS'], featured: true },
+        { slug: 'foodfusion', name: 'FoodFusion', industry: 'Restaurant', group: 'Hospitality & Dining', domain: 'foodfusion-dining.demo', heroTitle: 'Seasonal Fire-Cooked Tasting & Bistro.', cta: 'Reserve Table', img: 'src/assets/images/demo_foodfusion_dining_1795854138550.jpg', desc: 'Restaurant website with digital menu exploration, chef tasting highlights, and seamless table reservation UX.', overview: 'Hospitality site built to turn search and social visitors into booked evening covers.', palette: { bg: '#141210', surface: '#1F1B18', accent: '#EAB308', text: '#FEFCE8' }, features: ['Tasting vs. A La Carte menu tabs', 'Party size & seating time picker', 'Location & hours clarity'], stack: ['React', 'TypeScript', 'Express'], featured: true },
+        { slug: 'fitlife-studio', name: 'FitLife Studio', industry: 'Fitness', group: 'Healthcare & Wellness', domain: 'fitlife-club.demo', heroTitle: 'Precision Strength & Conditioning Club.', cta: 'Book Trial Pass', img: 'src/assets/images/demo_fitlife_studio_1795856635166.jpg', desc: 'Modern gym and fitness website featuring structured training programs, weekly class filtering, and trial pass sign-ups.', overview: 'Bold athletic digital identity converting visitors into studio members with clear timetables.', palette: { bg: '#0F172A', surface: '#1E293B', accent: '#84CC16', text: '#F8FAFC' }, features: ['Interactive weekly class timetable', 'Transparent membership comparison', 'One-tap trial class saving'], stack: ['React', 'TypeScript', 'Tailwind CSS'], featured: false },
+        { slug: 'novatech-solutions', name: 'NovaTech Solutions', industry: 'Technology', group: 'Real Estate & Tech', domain: 'novatech-cloud.demo', heroTitle: 'Resilient Cloud & Enterprise AI Systems.', cta: 'Explore Architecture', img: 'src/assets/images/demo_novatech_enterprise_1795856634137.jpg', desc: 'Corporate IT and technology company website structured for enterprise buyers evaluating cloud, security, and AI engineering.', overview: 'B2B technology concept communicating complex cloud architecture and AI delivery with clarity.', palette: { bg: '#0B1120', surface: '#151E32', accent: '#38BDF8', text: '#E2E8F0' }, features: ['Interactive architecture layer explorer', 'Clear enterprise engagement phases', 'Technical consultation flow'], stack: ['React', 'TypeScript', 'Node.js'], featured: true },
+        { slug: 'bloombeauty', name: 'BloomBeauty', industry: 'Beauty & Wellness', group: 'Healthcare & Wellness', domain: 'bloombeauty-spa.demo', heroTitle: 'Botanical Skin Care & Restorative Rituals.', cta: 'Reserve Ritual', img: 'src/assets/images/demo_bloombeauty_spa_1795856635529.jpg', desc: 'Elegant beauty and wellness business website crafted for holistic salons, skincare studios, and wellness sanctuaries.', overview: 'Calm, sensory-driven web design tailored to salons and skincare brands.', palette: { bg: '#F9F2F0', surface: '#FFFFFF', accent: '#9D5C63', text: '#3B1E2E' }, features: ['Curated facial & wellness menu', 'Transparent ritual durations & pricing', 'Appointment reservation preview'], stack: ['React', 'TypeScript', 'Tailwind CSS'], featured: false },
+      ];
+
+      const TESTIMONIALS = [
+        { initials: 'EC', name: 'Sample Client — E-commerce Owner', meta: 'Illustrative Apparel & Retail Brand · E-commerce Website Development', quote: 'Placeholder testimonial: Working with DigiNest transformed how customers browse our catalog on mobile. The product filtering and checkout flow feel effortless, and our brand finally looks established to international shoppers.' },
+        { initials: 'SF', name: 'Sample Client — Startup Founder', meta: 'Illustrative Technology Venture · Custom Website & AI Integration', quote: 'Placeholder testimonial: DigiNest understood our product positioning right away and translated complex workflows into a crisp, authoritative website. Having direct communication throughout the build kept every milestone on track.' },
+        { initials: 'RO', name: 'Sample Client — Restaurant Owner', meta: 'Illustrative Contemporary Dining Venue · Digital Menu & Reservation Site', quote: 'Placeholder testimonial: Guests frequently mention how easy it is to explore our seasonal menu and reserve a table directly from their phone. The design captures the atmosphere of our dining room cleanly.' },
+        { initials: 'PS', name: 'Sample Client — Advisory Principal', meta: 'Illustrative Consulting Practice · Business Website Redesign', quote: 'Placeholder testimonial: Our previous site felt outdated compared to the level of clients we serve. DigiNest redesigned our entire structure with clearer service pages and a streamlined project inquiry process.' },
+      ];
+
+      let activeFilter = 'All';
+      let currentModalProject = null;
+      let currentModalMode = 'demo';
+      let currentViewport = 'desktop';
+      let demoState = { nights: 3, suiteRate: 680, suiteName: 'Ocean Cliff Villa', bagCount: 0, bagTotal: 0, slot: '10:30 AM', menuTab: 'Tasting', day: 'Mon', layer: 'AI Orchestration' };
+
+      function navigateTo(page, preselectedService) {
+        const valid = ['home', 'services', 'portfolio', 'about', 'testimonials', 'contact'];
+        const target = valid.includes(page) ? page : 'home';
+        document.querySelectorAll('.page-section').forEach((sec) => sec.classList.remove('active'));
+        document.getElementById('page-' + target).classList.add('active');
+
+        document.querySelectorAll('.nav-link').forEach((link) => {
+          if (link.dataset.nav === target) {
+            link.classList.remove('text-[#AAB5C5]');
+            link.classList.add('text-[#FFD77A]');
+          } else {
+            link.classList.remove('text-[#FFD77A]');
+            link.classList.add('text-[#AAB5C5]');
+          }
+        });
+
+        if (preselectedService) {
+          const select = document.getElementById('fService');
+          if (select) select.value = preselectedService;
+        }
+
+        if (window.location.hash !== '#' + target) {
+          history.replaceState(null, '', '#' + target);
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function toggleMobileMenu() {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      }
+
+      function toggleHeroMute() {
+        const video = document.getElementById('heroIntroVideo');
+        const btn = document.getElementById('muteToggleBtn');
+        video.muted = !video.muted;
+        btn.textContent = video.muted ? 'Unmute' : 'Sound On';
+      }
+
+      function projectCardHTML(p) {
+        return `
+          <article class="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-[#0A1D3A] transition-colors hover:border-[#E8B84A]/50">
+            <button type="button" onclick="openDemoModal('${p.slug}', 'demo')" class="group relative block text-left cursor-pointer border-b border-white/10 bg-[#040E21]">
+              <div class="flex items-center justify-between border-b border-white/10 bg-[#06132B] px-3 py-2 text-[10px] text-[#AAB5C5]">
+                <span class="font-mono-data truncate">${p.domain}</span>
+                <span class="text-[#FFD77A] font-semibold">Live Preview ↗</span>
+              </div>
+              <div class="relative aspect-[16/10] w-full overflow-hidden" style="background: linear-gradient(135deg, ${p.palette.bg} 0%, ${p.palette.surface} 100%)">
+                <img src="${p.img}" alt="${p.name}" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.style.display='none'" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent"></div>
+                <div class="absolute inset-x-4 bottom-3">
+                  <p class="font-display text-sm font-bold text-white leading-snug">${p.heroTitle}</p>
+                  <span style="background:${p.palette.accent}; color:${p.palette.bg === '#F4F1EC' || p.palette.bg === '#F8FAFC' || p.palette.bg === '#F9F2F0' ? '#FFFFFF' : '#06132B'}" class="mt-2 inline-block rounded px-2.5 py-1 text-[10px] font-bold">${p.cta}</span>
+                </div>
+              </div>
+            </button>
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <p class="text-[11px] font-medium text-[#FFD77A]">Demo Project · ${p.industry}</p>
+                <h3 class="mt-1.5 font-display text-xl font-bold text-white">${p.name}</h3>
+                <p class="mt-2 text-sm leading-relaxed text-[#AAB5C5]">${p.desc}</p>
+              </div>
+              <div class="mt-6 flex items-center gap-3 border-t border-white/10 pt-4">
+                <button type="button" onclick="openDemoModal('${p.slug}', 'demo')" class="flex-1 rounded-lg bg-[#E8B84A] px-3 py-2.5 text-xs font-bold text-[#06132B] hover:bg-[#FFD77A] cursor-pointer">Live Demo</button>
+                <button type="button" onclick="openDemoModal('${p.slug}', 'details')" class="flex-1 rounded-lg border border-white/15 bg-[#06132B] px-3 py-2.5 text-xs font-semibold text-white hover:border-[#E8B84A] cursor-pointer">Project Details</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function renderStaticSections() {
+        document.getElementById('homeCoreServicesGrid').innerHTML = CORE_SERVICES.map((s) => `
+          <div class="flex flex-col justify-between rounded-xl border border-white/10 bg-[#0A1D3A] p-7 hover:border-[#E8B84A]/50">
+            <div>
+              <span class="font-mono-data text-xs font-medium text-[#E8B84A]">${s.num}.</span>
+              <h3 class="mt-3 font-display text-xl font-bold text-white">${s.title}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-[#AAB5C5]">${s.desc}</p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+              <button type="button" onclick="navigateTo('services')" class="text-xs font-semibold text-white hover:text-[#FFD77A] cursor-pointer">Service Details</button>
+              <button type="button" onclick="navigateTo('contact', '${s.cat}')" class="text-xs font-semibold text-[#FFD77A] hover:underline cursor-pointer">Inquire →</button>
+            </div>
+          </div>
+        `).join('');
+
+        document.getElementById('whyChooseGrid').innerHTML = WHY_CHOOSE.map((w) => `
+          <div class="rounded-xl border border-white/10 bg-[#06132B] p-6">
+            <div class="flex items-baseline gap-2.5">
+              <span class="font-mono-data text-xs font-semibold text-[#E8B84A]">${w.num}</span>
+              <h3 class="font-display text-base font-bold text-white">${w.title}</h3>
+            </div>
+            <p class="mt-2 text-sm leading-relaxed text-[#AAB5C5]">${w.desc}</p>
+          </div>
+        `).join('');
+
+        document.getElementById('homeFeaturedGrid').innerHTML = DEMO_PROJECTS.filter((p) => p.featured).slice(0, 6).map(projectCardHTML).join('');
+
+        const cardTestimonial = (t) => `
+          <div class="flex flex-col justify-between rounded-xl border border-white/10 bg-[#06132B] p-6">
+            <p class="text-sm leading-relaxed text-[#AAB5C5]">“${t.quote}”</p>
+            <div class="mt-6 flex items-center gap-3 border-t border-white/10 pt-4">
+              <div class="flex h-10 w-10 items-center justify-center rounded-lg border border-[#E8B84A]/30 bg-[#0A1D3A] font-display text-xs font-bold text-[#FFD77A]">${t.initials}</div>
+              <div>
+                <p class="text-sm font-semibold text-white">${t.name}</p>
+                <p class="text-xs text-[#AAB5C5]">${t.meta}</p>
+              </div>
+            </div>
+          </div>
+        `;
+        document.getElementById('homeTestimonialsGrid').innerHTML = TESTIMONIALS.slice(0, 2).map(cardTestimonial).join('');
+        document.getElementById('allTestimonialsGrid').innerHTML = TESTIMONIALS.map(cardTestimonial).join('');
+
+        document.getElementById('detailedServicesList').innerHTML = DETAILED_SERVICES.map((s) => `
+          <article class="rounded-xl border border-white/10 bg-[#0A1D3A] p-6 sm:p-10 grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-8 space-y-5">
+              <div>
+                <span class="font-mono-data text-xs font-semibold text-[#E8B84A]">${s.num}. Service Capability</span>
+                <h2 class="mt-2 font-display text-2xl font-bold text-white sm:text-3xl">${s.title}</h2>
+                <p class="mt-3 text-base leading-relaxed text-[#AAB5C5]">${s.summary}</p>
+              </div>
+              <div class="grid grid-cols-1 gap-6 border-t border-white/10 pt-5 sm:grid-cols-2 text-sm text-[#AAB5C5]">
+                <div><h3 class="font-display font-semibold text-[#FFD77A]">What It Offers</h3><p class="mt-2">${s.offers}</p></div>
+                <div><h3 class="font-display font-semibold text-[#FFD77A]">Who Needs It</h3><p class="mt-2">${s.who}</p></div>
+              </div>
+              <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3 border-t border-white/10 pt-5 text-xs text-white/90">
+                ${s.features.map((f) => `<li class="rounded-lg border border-white/10 bg-[#06132B] p-3">✓ ${f}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="lg:col-span-4 flex flex-col justify-center rounded-xl border border-white/10 bg-[#06132B] p-6">
+              <p class="text-sm font-medium text-white">Ready to scope ${s.title.toLowerCase()} for your company?</p>
+              <p class="mt-1 text-xs text-[#AAB5C5]">Direct consultation with founder Vishal Patel.</p>
+              <button type="button" onclick="navigateTo('contact', '${s.cat}')" class="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#E8B84A] px-5 py-2.5 text-sm font-semibold text-[#06132B] hover:bg-[#FFD77A] cursor-pointer">
+                Start ${s.title} Project →
+              </button>
+            </div>
+          </article>
+        `).join('');
+
+        renderPortfolio();
+      }
+
+      function renderPortfolio() {
+        const filters = ['All', 'Hospitality & Dining', 'Commerce & Retail', 'Healthcare & Wellness', 'Real Estate & Tech'];
+        document.getElementById('portfolioFilters').innerHTML = filters.map((f) => `
+          <button type="button" onclick="setPortfolioFilter('${f}')" class="min-h-[40px] rounded-lg px-4 py-2 text-xs font-semibold cursor-pointer ${
+            activeFilter === f ? 'bg-[#E8B84A] text-[#06132B]' : 'border border-white/15 bg-[#06132B] text-[#AAB5C5] hover:text-white'
+          }">${f}</button>
+        `).join('');
+
+        const list = activeFilter === 'All' ? DEMO_PROJECTS : DEMO_PROJECTS.filter((p) => p.group === activeFilter);
+        document.getElementById('portfolioAllGrid').innerHTML = list.map(projectCardHTML).join('');
+      }
+
+      function setPortfolioFilter(f) {
+        activeFilter = f;
+        renderPortfolio();
+      }
+
+      function openDemoModal(slug, mode) {
+        currentModalProject = DEMO_PROJECTS.find((p) => p.slug === slug);
+        if (!currentModalProject) return;
+        document.getElementById('modalTitle').textContent = currentModalProject.name;
+        document.getElementById('modalIndustry').textContent = currentModalProject.industry;
+        document.getElementById('demoModal').classList.remove('hidden');
+        setModalTab(mode);
+      }
+
+      function closeDemoModal() {
+        document.getElementById('demoModal').classList.add('hidden');
+      }
+
+      function setModalViewport(vp) {
+        currentViewport = vp;
+        document.getElementById('vpDesktopBtn').className = vp === 'desktop' ? 'rounded-lg border border-[#E8B84A] bg-[#06132B] px-2.5 py-1.5 text-[11px] font-semibold text-[#FFD77A] cursor-pointer' : 'rounded-lg border border-white/15 px-2.5 py-1.5 text-[11px] font-semibold text-[#AAB5C5] cursor-pointer';
+        document.getElementById('vpMobileBtn').className = vp === 'mobile' ? 'rounded-lg border border-[#E8B84A] bg-[#06132B] px-2.5 py-1.5 text-[11px] font-semibold text-[#FFD77A] cursor-pointer' : 'rounded-lg border border-white/15 px-2.5 py-1.5 text-[11px] font-semibold text-[#AAB5C5] cursor-pointer';
+        renderModalContent();
+      }
+
+      function setModalTab(mode) {
+        currentModalMode = mode;
+        const tabDemo = document.getElementById('tabLiveDemo');
+        const tabDet = document.getElementById('tabProjectDetails');
+        tabDemo.className = mode === 'demo' ? 'rounded-lg bg-[#E8B84A] px-3 py-1.5 text-xs font-bold text-[#06132B] cursor-pointer' : 'rounded-lg border border-white/15 px-3 py-1.5 text-xs font-semibold text-white cursor-pointer';
+        tabDet.className = mode === 'details' ? 'rounded-lg bg-[#E8B84A] px-3 py-1.5 text-xs font-bold text-[#06132B] cursor-pointer' : 'rounded-lg border border-white/15 px-3 py-1.5 text-xs font-semibold text-white cursor-pointer';
+        renderModalContent();
+      }
+
+      function renderModalContent() {
+        const p = currentModalProject;
+        if (!p) return;
+        const body = document.getElementById('modalBody');
+
+        if (currentModalMode === 'details') {
+          body.innerHTML = `
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-12">
+              <div class="md:col-span-6 overflow-hidden rounded-xl border border-white/10" style="background:${p.palette.surface}">
+                <img src="${p.img}" alt="${p.name}" class="aspect-[4/3] w-full object-cover" onerror="this.style.display='none'" />
+              </div>
+              <div class="md:col-span-6 space-y-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#E8B84A]">Demo Project · ${p.industry}</p>
+                <h4 class="font-display text-2xl font-bold text-white">${p.heroTitle}</h4>
+                <p class="text-sm leading-relaxed text-[#AAB5C5]">${p.overview}</p>
+                <div>
+                  <p class="text-xs font-semibold text-[#FFD77A] mb-2">Key Features</p>
+                  <ul class="space-y-1.5 text-xs text-[#AAB5C5]">${p.features.map((f) => `<li>✓ ${f}</li>`).join('')}</ul>
+                </div>
+                <p class="text-xs text-[#AAB5C5]"><strong class="text-white">Stack:</strong> ${p.stack.join(' · ')}</p>
+                <button type="button" onclick="closeDemoModal(); navigateTo('contact')" class="inline-flex rounded-lg bg-[#E8B84A] px-5 py-2.5 text-xs font-bold text-[#06132B] cursor-pointer">
+                  Build a Similar Website →
+                </button>
+              </div>
+            </div>
+          `;
+          return;
+        }
+
+        const wrapClass = currentViewport === 'mobile' ? 'mx-auto max-w-[390px]' : 'w-full';
+        let interactiveWidget = '';
+
+        if (p.slug === 'luxestay') {
+          const total = demoState.suiteRate * demoState.nights;
+          interactiveWidget = `
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="space-y-2">
+                ${[{n:'Horizon Pool Suite', r:520},{n:'Ocean Cliff Villa', r:680},{n:'Royal Sanctuary', r:940}].map(s => `
+                  <button type="button" onclick="demoState.suiteRate=${s.r}; demoState.suiteName='${s.n}'; renderModalContent();" class="w-full flex justify-between rounded-lg border p-3 text-xs cursor-pointer ${demoState.suiteName===s.n ? 'border-[#D4AF37] bg-white/5' : 'border-white/10'}">
+                    <span>${s.n}</span><span class="font-mono-data text-[#D4AF37]">$${s.r}/nt</span>
+                  </button>`).join('')}
+              </div>
+              <div class="rounded-lg border border-white/15 p-4 space-y-3 text-xs">
+                <div class="flex items-center justify-between">
+                  <span>Nights:</span>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="demoState.nights=Math.max(1,demoState.nights-1); renderModalContent();" class="h-6 w-6 rounded border border-white/20 cursor-pointer">-</button>
+                    <span class="font-mono-data font-bold">${demoState.nights}</span>
+                    <button type="button" onclick="demoState.nights=Math.min(14,demoState.nights+1); renderModalContent();" class="h-6 w-6 rounded border border-white/20 cursor-pointer">+</button>
+                  </div>
+                </div>
+                <div class="flex justify-between font-bold text-sm border-t border-white/10 pt-2">
+                  <span>Estimated Total</span><span class="font-mono-data text-[#D4AF37]">$${total.toLocaleString()}</span>
+                </div>
+              </div>
+            </div>`;
+        } else if (p.slug === 'urbancart') {
+          interactiveWidget = `
+            <div class="space-y-3">
+              <div class="flex justify-between items-center text-xs font-semibold">
+                <span>Capsule Catalog</span>
+                <span class="font-mono-data">Bag (${demoState.bagCount}) · $${demoState.bagTotal}</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                ${[{n:'Camel Wool Overcoat',pr:420},{n:'Milano Calfskin Tote',pr:295}].map(i => `
+                  <div class="flex items-center justify-between rounded-lg border border-black/15 bg-white p-3 text-xs">
+                    <div><p class="font-bold">${i.n}</p><p class="font-mono-data">$${i.pr}</p></div>
+                    <button type="button" onclick="demoState.bagCount++; demoState.bagTotal+=${i.pr}; renderModalContent();" class="rounded bg-[#B45309] px-3 py-1.5 text-white font-semibold cursor-pointer">Add</button>
+                  </div>`).join('')}
+              </div>
+            </div>`;
+        } else {
+          interactiveWidget = `
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${p.features.map((f) => `<div class="rounded-lg border border-current/15 p-3 text-xs">${f}</div>`).join('')}
+            </div>`;
+        }
+
+        body.innerHTML = `
+          <div style="background:${p.palette.bg}; color:${p.palette.text}" class="${wrapClass} overflow-hidden rounded-xl border border-white/15 transition-all">
+            <div class="flex items-center justify-between border-b border-current/15 px-6 py-4">
+              <span class="font-display text-base font-bold tracking-wider">${p.name.toUpperCase()}</span>
+              <span class="font-mono-data text-xs opacity-75">${p.domain}</span>
+            </div>
+            <div class="relative h-56 overflow-hidden" style="background:${p.palette.surface}">
+              <img src="${p.img}" alt="${p.name}" class="h-full w-full object-cover" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent"></div>
+              <div class="absolute inset-x-6 bottom-5 max-w-xl">
+                <p class="text-xs uppercase tracking-widest text-[#FFD77A]">${p.industry} Concept</p>
+                <h4 class="mt-1 font-display text-2xl font-bold text-white">${p.heroTitle}</h4>
+              </div>
+            </div>
+            <div class="p-6 space-y-5">
+              <p class="text-sm opacity-85">${p.desc}</p>
+              ${interactiveWidget}
+              <div class="flex flex-wrap items-center justify-between gap-4 border-t border-current/15 pt-4">
+                <span id="demoActionStatus" class="text-xs opacity-80">Interactive Demo Ready</span>
+                <div class="flex gap-3">
+                  <button type="button" onclick="document.getElementById('demoActionStatus').textContent='✓ Preview action confirmed for ${p.name}!'" style="background:${p.palette.accent}; color:#FFFFFF" class="rounded-lg px-4 py-2 text-xs font-bold cursor-pointer">${p.cta}</button>
+                  <button type="button" onclick="closeDemoModal(); navigateTo('contact')" class="rounded-lg border border-current/25 px-4 py-2 text-xs font-semibold cursor-pointer">Request Similar Site</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      async function handleStaticFormSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = document.getElementById('submitInquiryBtn');
+        const successBox = document.getElementById('formSuccessBox');
+        const errorBox = document.getElementById('formErrorBox');
+
+        successBox.classList.add('hidden');
+        errorBox.classList.add('hidden');
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        if (window.location.protocol === 'file:') {
+          form.submit();
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = 'Sending Inquiry...';
+
+        try {
+          const formData = new FormData(form);
+          const res = await fetch('https://formsubmit.co/ajax/diginestvp@gmail.com', {
+            method: 'POST',
+            headers: { Accept: 'application/json' },
+            body: formData,
+          });
+          if (!res.ok) throw new Error('Submission failed');
+
+          const fullName = document.getElementById('fFullName').value.trim();
+          const service = document.getElementById('fService').value;
+          successBox.textContent =
+            'Thank you, ' + fullName + '! Your ' + service + ' inquiry has been sent directly to Vishal Patel (diginestvp@gmail.com).';
+          successBox.classList.remove('hidden');
+          form.reset();
+        } catch (err) {
+          errorBox.textContent =
+            'Unable to send via AJAX right now. Please email diginestvp@gmail.com or message +91 8103748593 on WhatsApp.';
+          errorBox.classList.remove('hidden');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Submit Project Inquiry';
+        }
+      }
+
+      renderStaticSections();
+      const initialHash = window.location.hash.replace('#', '');
+      if (initialHash) navigateTo(initialHash);
+    </script>
+  </body>
+</html>
